@@ -1,0 +1,16 @@
+* {box-sizing:border-box}
+body {margin:0;background:#161616;color:#f4f4f4;font:1rem/1.55 "IBM Plex Mono",Consolas,monospace}
+main {max-width:64rem;margin:auto;padding:clamp(1rem,5vw,4rem)}
+header {display:flex;align-items:end;gap:2rem;border-bottom:1px solid #8d8d8d}
+h1 {font:600 clamp(3rem,8vw,7rem)/1 "IBM Plex Sans","Segoe UI",sans-serif;letter-spacing:-.065em;margin:.3em 0}
+header p {max-width:34ch}
+form {margin:2rem 0}fieldset {border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}
+legend,h2 {font-size:1.1rem;font-weight:bold;margin-bottom:.7rem}
+label {display:grid;grid-template-columns:auto 1fr;gap:0 .6rem;align-items:center;padding:1rem 2rem;background:#393939;cursor:pointer}
+small {grid-column:2;color:#d0d0d0}input {width:1.2rem;height:1.2rem;accent-color:#0f62fe}
+button {margin-top:1rem;background:#0f62fe;color:white;border:0;padding:.8rem 1.4rem;font:inherit;cursor:pointer}
+:focus-visible {outline:3px solid #fff;outline-offset:3px}
+section {border-left:4px solid #78a9ff;background:#262626;padding:1rem 1.5rem}
+ol {list-style:none;padding:0}li {border-top:1px solid #6f6f6f;padding:.8rem 0}strong {display:block;color:#a6c8ff}
+footer {margin-top:1.5rem}a {color:#a6c8ff}
+@media(max-width:660px){header{display:block}label{flex:1;padding:.7rem}section{padding:1rem}}

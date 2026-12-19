@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relay Desk · Failover lab</title><link rel="stylesheet" href="./style.css">
+<main><header><h1>Relay Desk</h1><p>Deliver one bulletin across two regions. Take a region offline and follow the next read.</p></header>
+<form><fieldset><legend>Regional availability</legend><label><input type="checkbox" id="East" checked> East <small>Primary</small></label><label><input type="checkbox" id="West" checked> West <small>Standby</small></label></fieldset><button>Send read request →</button></form>
+<section aria-live="polite"><h2>Request history</h2><p id="empty">Send a request to see its route.</p><ol id="history"></ol></section>
+<footer>Browser simulation · Latest 12 reads · <a href="https://github.com/Melvyncodes/multi-region-failover#run-the-http-lab">Run the local HTTP lab</a></footer></main><script type="module" src="./app.mjs"></script></html>
