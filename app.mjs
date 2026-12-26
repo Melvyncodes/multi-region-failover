@@ -15,3 +15,16 @@ document.querySelector("form").onsubmit = async event => {
   if (history.children.length > 12) history.lastElementChild.remove();
   document.querySelector("#empty").hidden = true;
 };
+const clearLog=document.createElement('button');
+clearLog.id='clear-log';
+clearLog.type='button';
+clearLog.textContent='Clear history';
+clearLog.hidden=true;
+history.after(clearLog);
+new MutationObserver(()=>{clearLog.hidden=!history.children.length}).observe(history,{childList:true});
+clearLog.onclick=()=>{
+ history.replaceChildren();
+ sequence=0;
+ document.querySelector('#empty').hidden=false;
+ document.querySelector('form button').focus();
+};
