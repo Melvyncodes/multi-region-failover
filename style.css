@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@700&family=Work+Sans:wght@400;500;600;700&display=swap");
 * {box-sizing:border-box}
 body {margin:0;background:#00212A;color:#E9F7F5;font:1rem/1.55 "IBM Plex Mono",Consolas,monospace}
 main {max-width:64rem;margin:auto;padding:clamp(1rem,5vw,4rem)}
@@ -65,4 +66,23 @@ section{border:1px solid var(--line);border-radius:15px;background:var(--card)}
 button{color:var(--on)}
 
 
+}
+
+/* Exo 2 headings and Work Sans interface */
+:root {
+  --display-face: "Exo 2", "Helvetica Neue", Arial, sans-serif;
+  --reading-face: "Work Sans", system-ui, sans-serif;
+}
+html, body, body :is(button, input, select, label, legend, summary, dt, dd, footer) {font-family:var(--reading-face)}
+body :is(h1,h2,h3) {font-family:var(--display-face);font-weight:700;line-height:1.14}
+body header h1, body #home h1, body .mast h1, body .hero h1 {letter-spacing:-.025em;line-height:1.06;font-weight:700}
+body h2, body h3 {letter-spacing:-.025em;text-wrap:balance}
+body :is(button,legend) {font-weight:700}
+body :is(td,dd,output) {font-variant-numeric:tabular-nums}
+
+
+
+@media(max-width:40rem){
+  body :is(h1,h2,h3,button,label){overflow-wrap:anywhere}
+  body :is(input,textarea,select){font-size:1rem}
 }
